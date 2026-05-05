@@ -72,9 +72,9 @@ const SERVICES = [
   },
   {
     icon: "code",
-    title: "Développement Web & Mobile",
+    title: "Développement Web",
     subtitle: "React · Node.js · Next.js · API",
-    desc: "Applications web et mobiles modernes, scalables et orientées expérience utilisateur avec les dernières technologies.",
+    desc: "Applications web , scalables et orientées expérience utilisateur avec les dernières technologies.",
     tag: "Full-Stack",
   },
   {
@@ -117,7 +117,7 @@ const PROJECTS = [
   },
   {
     name: "LogiTrack Pro",
-    desc: "Système de gestion logistique digitalisé pour une PME régionale. Suivi des stocks, livraisons et performances en temps réel.",
+    desc: "Système de gestion logistique digitalisé pour une PME . Suivi des stocks, livraisons et performances en temps réel.",
     tech: ["Next.js", "PostgreSQL", "REST API"],
     impact: "-30% coûts de gestion",
     color: "#1b4332",
@@ -565,12 +565,12 @@ export default function App() {
               <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: 16 }}>
                 <div>
                   <label style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 11, color: textMuted, letterSpacing: "0.12em", textTransform: "uppercase", display: "block", marginBottom: 8 }}>Votre nom</label>
-                  <input className="form-input" placeholder="Jean Dupont" value={formData.name}
+                  <input className="form-input" placeholder="Nom&Prénom" value={formData.name}
                     onChange={e => setFormData({ ...formData, name: e.target.value })} required />
                 </div>
                 <div>
                   <label style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 11, color: textMuted, letterSpacing: "0.12em", textTransform: "uppercase", display: "block", marginBottom: 8 }}>Email professionnel</label>
-                  <input className="form-input" type="email" placeholder="jean@entreprise.com" value={formData.email}
+                  <input className="form-input" type="email" placeholder="Votre email" value={formData.email}
                     onChange={e => setFormData({ ...formData, email: e.target.value })} required />
                 </div>
                 <div>
